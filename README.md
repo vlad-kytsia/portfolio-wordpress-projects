@@ -12,7 +12,7 @@ This portfolio includes selected commercial projects delivered for international
 - Front-End Developer (HTML5, CSS3, JavaScript, animations)  
 - Figma → WordPress specialist  
 - Experience with multilingual and RTL websites  
-- Strong experience with hosting migration, security setup, optimization, and QA  
+- Experience with hosting migration, domain and email setup, basic security hardening, performance optimization, and QA  
 - Focused on clean, scalable, and high-performance WordPress solutions  
 
 ---
@@ -79,26 +79,29 @@ Creation of four custom pages with animations and navigation improvements on a D
 ### **WordPress Development**
 - Custom Themes  
 - Gutenberg blocks  
-- ACF Pro (Flexible Content, Options)  
+- ACF / Secure Custom Fields (Flexible Content, Repeater, Options Page)  
+- Custom post types, taxonomies and REST API endpoints  
 - Elementor / Divi  
 - Custom PHP templates  
-- Polylang / WPML  
-- Contact Form 7  
-- Security plugins (iThemes, Wordfence, Solid Security)
+- Polylang (multilingual, RTL)  
+- Contact Form 7, Gravity Forms, HubSpot forms  
+- Yoast SEO  
+- UpdraftPlus backups, Solid Security (formerly iThemes Security)
 
 ### **Front-End**
 - HTML5  
-- CSS3 / SASS / BEM  
-- JavaScript  
+- CSS3 / SCSS (BEM, CSS Custom Properties)  
+- Vanilla JavaScript (no jQuery)  
 - Animations  
 - Responsive design
 
 ### **Additional Expertise**
 - Figma → WordPress conversion  
-- Website migration & domain transfer  
+- Website migration, domain and email setup  
+- Lead tracking: GTM dataLayer, Meta Pixel and Conversions API  
 - Performance optimization  
 - Cross-browser/device testing  
-- Accessibility (ADA, WCAG 2.1/2.2)
+- Accessible builds to ADA and WCAG 2.1/2.2 requirements
 
 ---
 
