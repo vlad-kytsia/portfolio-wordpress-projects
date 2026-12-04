@@ -28,7 +28,7 @@ This portfolio includes selected commercial projects delivered for international
 ---
 
 ## 🧑‍💻 About Me
-- 7+ years of commercial experience
+- 13+ years in design and 7+ years in web development
 - UI/UX design in Figma and WordPress development in one package
 - WordPress: custom themes, ACF / Secure Custom Fields, custom Gutenberg blocks, custom post types, REST API
 - Front-end: HTML5, SCSS with BEM, vanilla JavaScript, animations, mobile-first layouts
