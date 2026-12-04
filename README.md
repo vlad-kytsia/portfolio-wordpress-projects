@@ -102,8 +102,7 @@ A multilingual landing page built using the Astra theme and Gutenberg blocks. In
 
 ### 🔹 **FlowMate – Custom Divi Development**
 **Repo:** [flowmate-wordpress-project](https://github.com/vlad-kytsia/flowmate-wordpress-project)  
-**Live site:** https://flowmate.io/  
-Creation of four custom pages with animations and navigation improvements on a Divi-based WordPress website.
+Creation of four custom pages with animations and navigation improvements on a Divi-based WordPress website. The client has since moved the site to another platform, so the demo video in the repo shows the delivered pages.
 
 ---
 
