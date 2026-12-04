@@ -6,6 +6,16 @@ This portfolio includes selected commercial projects delivered for international
 
 ---
 
+## 🏅 Track Record
+- **Fiverr:** [Top Rated Seller](https://www.fiverr.com/vladymyr_kytsia), 5.0 rating from 424 reviews, on Fiverr since 2021
+- **13+ years** of design experience, 675+ Fiverr orders, 225+ clients across the USA, Canada, Israel, Europe and Australia
+- **Design work for brands** including Calendly, Menarini Group and Boehringer Ingelheim
+
+> "He pays close attention to every detail, responds well to feedback and consistently delivers excellent work."
+> — Client review on Fiverr (landing page redesign)
+
+---
+
 ## 🎯 Expertise in Practice
 - **Large custom themes:** Naviona — 34 Flexible Content layouts, 12 custom Gutenberg blocks, 4 custom post types, a resource library filtered over a custom REST endpoint.
 - **Lead generation and tracking:** Rate Shop Live — multi-step quote form, booking popup, three GTM dataLayer events, Meta Pixel and Conversions API sharing one event ID, personal data hashed before sending.
@@ -132,6 +142,7 @@ If you want to collaborate or have questions about my work:
 
 - **Email:** kytsia.agency@gmail.com
 - **LinkedIn:** https://www.linkedin.com/company/kytsia-web-agency/
+- **Fiverr:** https://www.fiverr.com/vladymyr_kytsia
 - **GitHub:** https://github.com/vlad-kytsia
 
 ---
