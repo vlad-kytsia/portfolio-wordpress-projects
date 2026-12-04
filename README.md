@@ -1,19 +1,41 @@
-# Vlad Kytsia – WordPress Developer Portfolio
+# Vlad Kytsia – Web Designer & WordPress Developer Portfolio
 
-Hi! My name is Vlad, and I am a Front-End and WordPress Developer specializing in custom theme development, Figma-to-WordPress integration, Gutenberg blocks, custom Gutenberg block development, ACF structures, multilingual websites, and performance-optimized landing pages.
+Hi! My name is Vlad. I design websites in Figma and build them as custom WordPress themes, so one person is responsible for the result from the first mockup to the launched site. My clients edit their content themselves, without a developer.
 
-This portfolio includes selected commercial projects delivered for international clients.
+This portfolio includes selected commercial projects delivered for international clients: consulting, insurance, logistics, healthcare, electrical services, fintech and SaaS.
+
+---
+
+## 🎯 Expertise in Practice
+- **Large custom themes:** Naviona — 34 Flexible Content layouts, 12 custom Gutenberg blocks, 4 custom post types, a resource library filtered over a custom REST endpoint.
+- **Lead generation and tracking:** Rate Shop Live — multi-step quote form, booking popup, three GTM dataLayer events, Meta Pixel and Conversions API sharing one event ID, personal data hashed before sending.
+- **Technical SEO:** Autos On The Go — found why new service pages were not indexed (stale canonical URLs in the database), fixed canonicals and 301 redirects, sitemap restored from 21 to all 31 pages.
+- **Accessibility:** ConnectABA — built from scratch to ADA and WCAG 2.1/2.2 requirements.
+- **Multilingual and RTL:** LDVILL in 5 languages on Polylang; HasibPay in English and Arabic with an RTL layout.
+- **Secure forms and integrations:** nonce checks, honeypot fields, rate limiting, Cloudflare Turnstile, HubSpot Forms API, an allowlist SVG sanitizer.
+- **Working inside page builders when needed:** FlowMate — custom pages in Divi, with workarounds for Divi bugs.
 
 ---
 
 ## 🧑‍💻 About Me
-- 7+ years of commercial development experience  
-- WordPress Developer (custom themes, Gutenberg, custom Gutenberg blocks, ACF, Elementor, Divi)  
-- Front-End Developer (HTML5, CSS3, JavaScript, animations)  
-- Figma → WordPress specialist  
-- Experience with multilingual and RTL websites  
-- Experience with hosting migration, domain and email setup, basic security hardening, performance optimization, and QA  
-- Focused on clean, scalable, and high-performance WordPress solutions  
+- 7+ years of commercial experience
+- UI/UX design in Figma and WordPress development in one package
+- WordPress: custom themes, ACF / Secure Custom Fields, custom Gutenberg blocks, custom post types, REST API
+- Front-end: HTML5, SCSS with BEM, vanilla JavaScript, animations, mobile-first layouts
+- Elementor and Divi when the client's site already runs on them
+- Multilingual websites on Polylang, including Arabic RTL
+- Accessible websites built to ADA and WCAG 2.1/2.2
+- Technical SEO: Yoast, canonical URLs, sitemaps, 301 redirects
+- Hosting migration, domain and email setup, basic security hardening, performance optimization and QA
+
+---
+
+## 🔧 How I Work
+1. Design in Figma first, approved by the client before development.
+2. Full backup before any change on a live site.
+3. Development on a local or staging copy while the live site keeps running.
+4. Fixes at the root cause in the theme code, not in plugin files.
+5. Checks on desktop and mobile in Chrome, Firefox, Safari and Edge before launch.
 
 ---
 
