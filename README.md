@@ -19,17 +19,17 @@ This portfolio includes selected commercial projects delivered for international
 
 ## 🏆 Featured Projects
 
-### 🔹 **LDVILL – Custom WordPress Theme (Figma → HTML → WP)**
-**Repo:** [ldvill-wordpress-project](https://github.com/vlad-kytsia/ldvill-wordpress-project)  
-**Live site:** https://ldvill.com/  
-A custom WordPress theme developed from a full Figma design. Includes ACF integration, custom PHP templates, animations, and a fully responsive layout.
+### 🔹 **Naviona – Custom WordPress Theme for a Microsoft Dynamics 365 Consulting Company**
+**Repo:** [naviona-wordpress-project](https://github.com/vlad-kytsia/naviona-wordpress-project)  
+**Live site:** https://naviona2026.kinsta.cloud/  
+Designed in Figma and built as a custom WordPress theme. A page builder on custom fields with 34 Flexible Content layouts, 12 custom Gutenberg blocks, custom post types, a filterable resource library over the REST API, webinars with add-to-calendar, and HubSpot forms protected by Cloudflare Turnstile.
 
 ---
 
-### 🔹 **ConnectABA – ADA & WCAG Accessible WordPress Website**
-**Repo:** [connectaba-wordpress-project](https://github.com/vlad-kytsia/connectaba-wordpress-project)  
-**Live site:** https://connectaba.org/  
-An accessibility-focused WordPress website meeting ADA and WCAG 2.1/2.2 requirements. Custom theme, Polylang, ACF, security setup, hosting migration.
+### 🔹 **Rate Shop Live – Custom WordPress Theme with Lead Tracking and Conversions API**
+**Repo:** [rateshoplive-wordpress-project](https://github.com/vlad-kytsia/rateshoplive-wordpress-project)  
+**Live site:** https://rateshoplive.com/  
+A custom WordPress theme for a life insurance rate comparison service, built from Figma without a page builder. Multi-step quote form, on-site booking popup, GTM dataLayer events, Meta Pixel and Conversions API with deduplication.
 
 ---
 
@@ -41,37 +41,36 @@ Custom WordPress multi-page website with a blog, built from scratch from a custo
 
 ---
 
-### 🔹 **FlowMate – Custom Divi Development**
-**Repo:** [flowmate-wordpress-project](https://github.com/vlad-kytsia/flowmate-wordpress-project)  
-**Live site:** https://flowmate.io/  
-Creation of four custom pages with animations and navigation improvements on a Divi-based WordPress website.
+### 🔹 **ConnectABA – ADA & WCAG Accessible WordPress Website**
+**Repo:** [connectaba-wordpress-project](https://github.com/vlad-kytsia/connectaba-wordpress-project)  
+**Live site:** https://connectaba.org/  
+An accessibility-focused WordPress website meeting ADA and WCAG 2.1/2.2 requirements. Built from Figma as a custom theme with ACF fields and Contact Form 7, with the structure and interactions adapted to the accessibility requirements.
 
 ---
 
-### 🔹 **HasibPay – Multilingual Landing Page (EN + AR)**
-**Repo:** [hasibpay-wordpress-project](https://github.com/vlad-kytsia/hasibpay-wordpress-project)  
-**Live site:** https://hasibpay.com/  
-A multilingual landing page built using the Astra theme and Gutenberg blocks. Includes RTL layout for Arabic, Polylang setup, Contact Form 7, and hosting/domain migration.
-
----
-
-### 🔹 **Naviona – Custom WordPress Theme for a Microsoft Dynamics 365 Consulting Company**
-**Repo:** [naviona-wordpress-project](https://github.com/vlad-kytsia/naviona-wordpress-project)  
-**Live site:** https://naviona2026.kinsta.cloud/  
-Designed in Figma and built as a custom WordPress theme. Flexible Content page builder on custom fields, 13 custom Gutenberg blocks, custom post types, a filterable resource library over the REST API, webinars with add-to-calendar, and HubSpot forms protected by Cloudflare Turnstile.
-
----
-
-### 🔹 **Rate Shop Live – Custom WordPress Theme with Lead Tracking and Conversions API**
-**Repo:** [rateshoplive-wordpress-project](https://github.com/vlad-kytsia/rateshoplive-wordpress-project)  
-**Live site:** https://rateshoplive.com/  
-A custom WordPress theme for a life insurance rate comparison service, built from Figma without a page builder. Multi-step quote form, on-site booking popup, GTM dataLayer events, Meta Pixel and Conversions API with deduplication.
+### 🔹 **LDVILL – Custom WordPress Theme (Figma → HTML → WP)**
+**Repo:** [ldvill-wordpress-project](https://github.com/vlad-kytsia/ldvill-wordpress-project)  
+**Live site:** https://ldvill.com/  
+A custom WordPress theme developed from a full Figma design. Includes ACF integration, custom PHP templates, animations, and a fully responsive layout.
 
 ---
 
 ### 🔹 **KYTSIAWEB – Website for a Web Design Agency**
 **Repo:** [kytsiaweb-wordpress-project](https://github.com/vlad-kytsia/kytsiaweb-wordpress-project)  
 A responsive WordPress website built from Figma for a web design agency, with category filtering and ACF-powered dynamic content. Demo video and screenshots are in the repo.
+
+---
+
+### 🔹 **HasibPay – Multilingual Landing Page (EN + AR)**
+**Repo:** [hasibpay-wordpress-project](https://github.com/vlad-kytsia/hasibpay-wordpress-project)  
+A multilingual landing page built using the Astra theme and Gutenberg blocks. Includes RTL layout for Arabic, Polylang setup, Contact Form 7, and hosting, domain and email setup for launch.
+
+---
+
+### 🔹 **FlowMate – Custom Divi Development**
+**Repo:** [flowmate-wordpress-project](https://github.com/vlad-kytsia/flowmate-wordpress-project)  
+**Live site:** https://flowmate.io/  
+Creation of four custom pages with animations and navigation improvements on a Divi-based WordPress website.
 
 ---
 
