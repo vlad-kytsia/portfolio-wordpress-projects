@@ -7,7 +7,8 @@ This portfolio includes selected commercial projects delivered for international
 ---
 
 ## 🏅 Track Record
-- **Fiverr:** [Top Rated Seller](https://www.fiverr.com/vladymyr_kytsia), 5.0 rating from 424 reviews, on Fiverr since 2021
+- **Fiverr:** [Vetted Pro and Top Rated Seller](https://www.fiverr.com/vladymyr_kytsia), 5.0 rating from 424 reviews, on Fiverr since 2021
+- **Vetted by Fiverr Pro for:** Website Design, Landing Page Design, App Design, UX Design, Design Consultation, Logo, Icon, Brochure and Social Media Design
 - **13+ years** of design experience, 675+ Fiverr orders, 225+ clients across the USA, Canada, Israel, Europe and Australia
 - **Design work for brands** including Calendly, Menarini Group and Boehringer Ingelheim
 
